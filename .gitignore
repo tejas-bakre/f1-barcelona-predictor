@@ -1,0 +1,10 @@
+cache/
+data/raw/*
+data/processed/*
+models/*.pkl
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+__pycache__/
+*.pyc
+.env
